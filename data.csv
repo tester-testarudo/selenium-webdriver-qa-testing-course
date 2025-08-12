@@ -1,0 +1,4 @@
+name,address,city,state,zip_code,card_number,card_month,card_year,name_on_card
+Manuel,Calle 5L,Barcelona,Barcelona,08911,4154784859874587,12,2030,Manuel Ledezma
+Lucía,Av. Libertador,Buenos Aires,CABA,1001,4111111111111111,08,2026,Lucía Méndez
+John,Main St,New York,NY,10001,4242424242424242,05,2025,John Smith
