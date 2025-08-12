@@ -1,6 +1,6 @@
 
 from selenium.webdriver.common.by import By
-
+from time import sleep
 
 def test_purchase_a_ticket(driver):
     driver.get("https://blazedemo.com")
@@ -39,6 +39,9 @@ def test_purchase_a_ticket(driver):
     name_on_card.send_keys("Manuel Ledezma")
     purchase_flight = driver.find_element(By.XPATH,"//input[@value='Purchase Flight']")
     purchase_flight.click()
-
+    assert "Thank you for your purchase today!" in driver.page_source, "El mensaje no fue encontrado"
+    
 def test_visit_web(driver):
     driver.get("https://blazedemo.com")
+    sleep(2)
+    assert "BlazeDemo" in driver.title, "La pagina principal no se encuentra"
