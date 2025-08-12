@@ -2,6 +2,7 @@
 import csv
 from pathlib import Path
 import pytest
+import allure
 from pages.home_page import HomePage
 from pages.confirmation_page import ConfirmationPage
 from pages.flights_page import FlightsPage
@@ -29,6 +30,10 @@ def leer_datos():
 
 
 
+@allure.title("Compra de pasaje de aviòn")
+@allure.description("Compra de pasaje de aviòn por medio de BlazeDemo")
+@allure.tag("Smoke","Critical")
+@allure.title("Compra de pasaje de aviòn")
 def test_purchase_a_ticket(driver,name,address,city,state,zip_code,card_number,card_month,card_year,name_on_card):
     driver.get("https://blazedemo.com")
     home = HomePage(driver)
@@ -42,6 +47,10 @@ def test_purchase_a_ticket(driver,name,address,city,state,zip_code,card_number,c
     confirmation.confirme_message()
 
 
+
+@allure.title("Visita a la Pagina web")
+@allure.description("Visita a la web de BlazeDemo")
+@allure.tag("Smoke","Critical")
 def test_visit_web(driver):
     driver.get("https://blazedemo.com")
     home = HomePage(driver)
